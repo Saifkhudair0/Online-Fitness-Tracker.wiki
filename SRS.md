@@ -1,0 +1,30 @@
+# Table of Content
+1. [Introduction](#Introduction)
+2. [Functional Requirements](#Functional-Requirements)
+3. [Quality Attributes](#Quality-Attributes)
+4. [Constraints]()
+5. [Actors-Roles]()
+6. [Assumptions]()
+
+# Introduction
+<div>
+FitTrack is an online fitness tracker designed to motivate users to achieve their health and wellness goals effectively and efficiently.
+Enter FitTrack your thorough online fitness tracker designed to change the way you approach health and wellness.
+Whether you're an athlete striving for peak performance or someone beginning on their fitness journey, FitTrack is here to support you every step of the way.<br>
+FitTrack aims to empower individuals by providing them with insightful data about their fitness journey. By tracking key metrics such as exercise routines, dietary habits, and more.Users gain a deeper understanding of their overall health and can make informed decisions to optimize their well being.
+</div><br>
+
+## Functional Requirements
+1. The system shall allow users to create an account with a unique username and password.
+2. The system shall support user profile management, including the ability to update personal information and preferences.
+3. Users shall be able to track their exercise routines, including types of exercises and duration.
+4. The system shall allow users to enter dietary information, including meals consumed.
+5. The system shall generate personalized workout plans based on users fitness goals, current fitness level, and preferences.
+6. The system shall provide meal recommendations related to users dietary needs and goals.
+
+## Quality Attributes
+1. The system shall have high availability to ensure a smooth user experience.
+2. The system shall support concurrent user access without effecting responsiveness / user experience.
+3. The system shall be secure.
+4. The system shall be user-friendly including a simple user interface supporting all users of disabilities.
+5. The system shall regularly backup user data to prevent data loss incase of system failure.
