@@ -2,9 +2,9 @@
 1. [Introduction](#Introduction)
 2. [Functional Requirements](#Functional-Requirements)
 3. [Quality Attributes](#Quality-Attributes)
-4. [Constraints]()
-5. [Actors-Roles]()
-6. [Assumptions]()
+4. [Constraints](#Constraints)
+5. [Actors-Roles](#Actors-Roles)
+6. [Assumptions](#Assumptions)
 
 # Introduction
 <div>
@@ -28,3 +28,16 @@ FitTrack aims to empower individuals by providing them with insightful data abou
 3. The system shall be secure.
 4. The system shall be user-friendly including a simple user interface supporting all users of disabilities.
 5. The system shall regularly backup user data to prevent data loss incase of system failure.
+
+## Constraints
+1. The system shall adhere to data privacy regulations.
+2. The system shall be designed to handle a growing user-base and increasing data volume overtime.
+3. The system shall be compatible with modern devices.
+
+## Actors Roles
+1. User (Primary actor) who interacts with the system logging in and creating a profile.
+2. Administrator responsible for managing the overall operations and maintaining the system.
+
+### Assumptions
+1. We assume that the user has a reliable internet connection to access the system.
+2. We assume that the user has a compatible device to interact with the system.
