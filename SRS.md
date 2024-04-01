@@ -6,6 +6,7 @@
 5. [Actors-Roles](#Actors-Roles)
 6. [Assumptions](#Assumptions)
 
+
 # Introduction
 <div>
 FitTrack is an online fitness tracker designed to motivate users to achieve their health and wellness goals effectively and efficiently.
@@ -41,3 +42,6 @@ FitTrack aims to empower individuals by providing them with insightful data abou
 ### Assumptions
 1. We assume that the user has a reliable internet connection to access the system.
 2. We assume that the user has a compatible device to interact with the system.
+
+## Use Case 
+![use case](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/d03f3072-1788-4c82-b4db-a68fd0d0694f)
