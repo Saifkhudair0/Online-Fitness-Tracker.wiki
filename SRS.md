@@ -45,3 +45,6 @@ FitTrack aims to empower individuals by providing them with insightful data abou
 
 ## Use Case 
 ![use case](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/d03f3072-1788-4c82-b4db-a68fd0d0694f)
+
+## Context Diagram
+![Untitled](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/510f10bc-9c8e-4e64-a9eb-b1ae59a9754b)
