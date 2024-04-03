@@ -5,6 +5,8 @@
 4. [Constraints](#Constraints)
 5. [Actors-Roles](#Actors-Roles)
 6. [Assumptions](#Assumptions)
+7. [Use Case](#Use-Case)
+8. [Context Diagram](#Context-Diagram)
 
 
 # Introduction
