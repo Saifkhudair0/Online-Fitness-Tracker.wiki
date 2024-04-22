@@ -15,8 +15,16 @@ From activity tracking and work out planning to goal setting.
 Also the system offers tools to support the users in their fitness journey as well as it is made to be scalable allowing future user demands and technological advances.
 
 # System Architecture
+* Component Diagram:
+![Untitled](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/fe024f3f-a4b6-4310-bea7-107777087bca)
+* Class Diagram:
+
+* Sequence Diagram:
+
 
 # Design Patterns and Principles
+
+
 
 #Data Design
 ![Capture](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/409f093b-9aa3-4813-a6e5-798453f4b511)
