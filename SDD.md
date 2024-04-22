@@ -1,10 +1,10 @@
 # Table of Content
-1. [Introduction] (#Introduction)
-2. [System Architecture] (#System-Architecture)
-3. [Design Patterns and Principles] (#Design-Patterns-and-Principles)
+1. [Introduction](#Introduction)
+2. [System Architecture](#System-Architecture)
+3. [Design Patterns and Principles](#Design-Patterns-and-Principles)
 4. [Data Design](#Data-Design)
 5. [User Interface](#User-Interface)
-6. [Dependencies] (#Dependencies)
+6. [Dependencies](#Dependencies)
 
 # Introduction
 * Purpose
