@@ -6,7 +6,7 @@
 5. [User Interface](#User-Interface)
 6. [Dependencies] (#Dependencies)
 
-#Introduction
+# Introduction
 * Purpose
 The Purpose behind the Online Fitness Tracker is to solve a problem with a certain people and to motivate people to achieve their health and wellness goals effectively and efficiently through out our application.
 * Scope:
