@@ -1,6 +1,26 @@
 # Table of Content
-1. [Entity Relational Diagram](#Entity-Relational-Diagram)
-2. [User Interface](#User-Interface)
+1. [Introduction] (#Introduction)
+2. [System Architecture] (#System-Architecture)
+3. [Design Patterns and Principles] (#Design-Patterns-and-Principles)
+4. [Data Design](#Data-Design)
+5. [User Interface](#User-Interface)
+6. [Dependencies] (#Dependencies)
 
-# Entity Relational Diagram
+# Introduction
+* Purpose
+The Purpose behind the Online Fitness Tracker is to solve a problem with a certain people and to motivate people to achieve their health and wellness goals effectively and efficiently through out our application.
+* Scope:
+The scope of the online fitness tracker system covers a wide range of features and functionalities targeted to meet the needs of the users.
+From activity tracking and work out planning to goal setting.
+Also the system offers tools to support the users in their fitness journey as well as it is made to be scalable allowing future user demands and technological advances.
+
+# System Architecture
+
+# Design Patterns and Principles
+
+# Data Design
 ![Capture](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/409f093b-9aa3-4813-a6e5-798453f4b511)
+
+# User Interface
+
+# Dependencies
