@@ -17,10 +17,6 @@ Also the system offers tools to support the users in their fitness journey as we
 # System Architecture
 * Component Diagram:
 ![Untitled](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/fe024f3f-a4b6-4310-bea7-107777087bca)
-* Class Diagram:
-
-* Sequence Diagram:
-
 
 # Design Patterns and Principles
 
