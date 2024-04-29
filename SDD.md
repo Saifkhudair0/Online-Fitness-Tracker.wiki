@@ -24,11 +24,9 @@ Also the system offers tools to support the users in their fitness journey as we
 
 # Design Patterns and Principles
 
-* Design Patterns:
-Observer Pattern: We will be using this pattern it allows objects to subscribe and receive notifications about changes in another object's state
+* Observer Pattern: We will be using this pattern it allows objects to subscribe and receive notifications about changes in another object's state
 as well as useful for real time updates on fitness statistics like tracking progress or notifying users of achievements
-* Design Principles:
-Single Responsibility Principle (SRP):Each class should have only one responsibility this way we are ensuring that each class of the system has a clear
+* Single Responsibility Principle (SRP):Each class should have only one responsibility this way we are ensuring that each class of the system has a clear
 purpose making it easier to maintain and this way we are improving the maintainability
 * Dependency inversion Principle (DIP):When we are applying this principle it will help with the flexibility of the website as well as increasing the decoupling
 
