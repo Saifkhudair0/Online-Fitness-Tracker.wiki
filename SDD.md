@@ -36,8 +36,8 @@ purpose making it easier to maintain and this way we are improving the maintaina
 # User Interface
 
 # Dependencies
-Data Storage Dependencies:
-Database Systems: MySQL to store the user profiles and fitness data 
+* Data Storage Dependencies:
+1. Database Systems: MySQL to store the user profiles and fitness data 
 
 * External API Dependencies:
 1. Geolocation API: To track outdoor activities for the user
