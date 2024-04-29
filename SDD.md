@@ -26,7 +26,7 @@ Also the system offers tools to support the users in their fitness journey as we
 
 
 
-#Data Design
+# Data Design
 ![Capture](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/409f093b-9aa3-4813-a6e5-798453f4b511)
 
 # User Interface
