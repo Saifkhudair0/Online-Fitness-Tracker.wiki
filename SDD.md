@@ -30,8 +30,7 @@ as well as useful for real time updates on fitness statistics like tracking prog
 * Design Principles:
 Single Responsibility Principle (SRP):Each class should have only one responsibility this way we are ensuring that each class of the system has a clear
 purpose making it easier to maintain and this way we are improving the maintainability
-
-Dependency inversion Principle (DIP):When we are applying this principle it will help with the flexibility of the website as well as increasing the decoupling
+* Dependency inversion Principle (DIP):When we are applying this principle it will help with the flexibility of the website as well as increasing the decoupling
 
 # Data Design
 ![Capture](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/409f093b-9aa3-4813-a6e5-798453f4b511)
