@@ -29,6 +29,12 @@ purpose making it easier to maintain and this way we are improving the maintaina
 ![Capture](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/409f093b-9aa3-4813-a6e5-798453f4b511)
 
 # User Interface
+* Wire Frame:
+![Capture](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/a9239913-15b5-496a-81d2-18e5b8ac4c2b)
+![Capture2](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/593a2120-0350-4946-a613-f672cd907428)
+![Capture3](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/0ffb09d0-4da8-4d83-bf98-17e7b107c4cd)
+* Prototype:
+
 
 # Dependencies
 * Data Storage Dependencies:
