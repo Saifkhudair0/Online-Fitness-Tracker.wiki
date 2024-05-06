@@ -8,7 +8,7 @@
 
 # Introduction
 * Purpose
-The Purpose behind the Online Fitness Tracker is to solve a problem with a certain people and to motivate people to achieve their health and wellness goals effectively and efficiently through out our application.
+The Purpose behind the Online Fitness Tracker Design is to make it easy for the users to interact with it and learn it by increasing the usability of the system. 
 * Scope:
 The scope of the online fitness tracker system covers a wide range of features and functionalities targeted to meet the needs of the users.
 From activity tracking and work out planning to goal setting.
