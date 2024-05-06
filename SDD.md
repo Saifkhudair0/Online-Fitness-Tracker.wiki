@@ -47,3 +47,10 @@ purpose making it easier to maintain and this way we are improving the maintaina
 * Payment API Dependencies:
 1. Visa/Master Card API
 2. Paypal API
+
+
+
+
+TO DO LIST:
+Add a subscription page for the payment
+Add something that uses The Geo location
