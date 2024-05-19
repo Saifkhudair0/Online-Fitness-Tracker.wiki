@@ -19,7 +19,8 @@ Also the system offers tools to support the users in their fitness journey as we
 ![Untitled](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/fe024f3f-a4b6-4310-bea7-107777087bca)
 * Sequence Diagram:
 ![Capture222](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/d425a5bb-664f-4d04-8f7e-241291a64ae7)
-
+* Class Diagram:
+![image](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/c03c146f-6723-4b0e-943a-a6d1bf5649f5)
 
 # Design Patterns and Principles
 
