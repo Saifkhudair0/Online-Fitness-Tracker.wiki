@@ -39,7 +39,8 @@ purpose making it easier to maintain and this way we are improving the maintaina
 * ![Capture3](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/0ffb09d0-4da8-4d83-bf98-17e7b107c4cd)
 <br><br><br><br>
 * Prototype:
-* ![Capture1](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/65a30f68-8ad1-4286-b1c1-3174056684ce)
+* ![Screenshot_15553](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/35eed6dc-a709-4e49-b8cf-e8f56b349de2)
+
 <br><br>
 * ![Capture2](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/326ddaf0-bb5c-49f1-83e1-ec75a66828e1)
 <br><br>
