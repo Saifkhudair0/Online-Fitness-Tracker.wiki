@@ -2,7 +2,7 @@
 1. [Introduction](#Introduction)
 2. [Overview of the Software](#Overview-of-the-Software)
 3. [Purpose of the User Guide](#Purpose-of-the-User-Guide)
-4. [User Interface Overview](#Target-Audience-and-Prerequisites)
+4. [User Interface Overview](#User-Interface-Overview)
 5. [Target Audience and Prerequisites](#Target-Audience-and-Prerequisites)
 6. [Target Audience and Prerequisites](#Target-Audience-and-Prerequisites)
 7. [Target Audience and Prerequisites](#Target-Audience-and-Prerequisites)
