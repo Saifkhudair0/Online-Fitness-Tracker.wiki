@@ -6,9 +6,9 @@
 5. [Features and Functionality](#Features-and-Functionality)
 * 5.1 [How to Subscribe to the application?](#How-to-Subscribe-to-the-application)
 * 5.2 [How to edit your Profile?](#How-to-edit-your-Profile)
-* 5.3 [How to Edit your Meals?](#How-to-Edit-your-Meals-?)
-* 5.4 [How to Add Meals?](#How-to-Add-Meals-?)
-* 5.5 [How to Add Goals and mark them completed?](#How-to-Add-Goals-and-mark-them-completed-?)
+* 5.3 [How to Edit your Meals?](#How-to-Edit-your-Meals)
+* 5.4 [How to Add Meals?](#How-to-Add-Meals)
+* 5.5 [How to Add Goals and mark them completed?](#How-to-Add-Goals-and-mark-them-completed)
 
 6. [Data Input and Output](#Data-Input-and-Output)
 7. [Troubleshooting and FAQs](#Troubleshooting-and-FAQs)
