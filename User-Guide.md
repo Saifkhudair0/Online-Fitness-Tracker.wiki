@@ -60,7 +60,17 @@ Fitness Tracker features offer to help you achieve your fitness goals:
 2. There is one subscription option: Monthly Subscription for $19.99.
 3. Tap on “Pay with Credit Card”.
 4. Enter your credit card information on the designated fields.
-5. Tap on “Subscribe” to finalize your purchase.
+5. Tap on “Subscribe” to finalize your purchase.<hr>
+###  **How to edit your Profile?** <br>
+![image](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/4ea5ad3d-51bf-4842-999b-83eac214580a) ![image](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/defbf832-d6bf-4a06-b4bb-a3bd5a11e18a)
+1. Tap on your profile picture located at the top right corner of the app.
+2. This will direct you to your profile page.
+3. On your profile page, several options are editable such as your name, username, email, age, weight, bio and phone. Tap on the section you want to edit.
+4. Edit your information on the designated field.
+5. Once done editing, tap on “Save” to save the changes you made on your profile.
+
+
+
 
 
 
