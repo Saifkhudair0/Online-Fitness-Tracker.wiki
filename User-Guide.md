@@ -4,7 +4,7 @@
 3. [Purpose of the User Guide](#Purpose-of-the-User-Guide)
 4. [User Interface Overview](#User-Interface-Overview)
 5. [Features and Functionality](#Features-and-Functionality)
-* 5.1 [How to Subscribe to the application?](#How-to-Subscribe-to-the-application?)
+5.1 [How to Subscribe to the application?](#How-to-Subscribe-to-the-application?)
 * 5.2 [How to edit your Profile?](#How-to-edit-your-Profile?)
 * 5.3 [How to Edit your Meals?](#How-to-Edit-your-Meals?)
 * 5.4 [How to Add Meals?](#How-to-Add-Meals?)
