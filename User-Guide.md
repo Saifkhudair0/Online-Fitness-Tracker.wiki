@@ -103,12 +103,12 @@ Fitness Tracker allows you to input and output data in the following ways:
 
 # Troubleshooting and FAQs:
 
-## Common Issues and Solutions:
+## Common Issues and Solutions
 
 * **Unable to Log In**: Ensure you're using the correct username and password. 
 * **App Crashing**: Check if your device meets the minimum system requirements and update the app to the latest version. 
 * **Syncing Problems**: Ensure your device is connected to the internet and try restarting the app. If syncing issues persist, log out and log back in, or reinstall the app.
-## Frequently Asked Questions and Answers:
+## Frequently Asked Questions and Answers
 
 * Q: Can I access Fitness Tracker on multiple devices?
 * A: Yes, you can access Fitness Tracker on multiple devices by logging in with the same account credentials.
