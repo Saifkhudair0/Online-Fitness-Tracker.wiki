@@ -122,15 +122,15 @@ Fitness Tracker allows you to input and output data in the following ways:
 
 # Tips and Best Practices:
 
-## Suggestions for Efficient Use of the Software:
+## Suggestions for Efficient Use of the Software
 
-* Set Goals: Define clear and achievable fitness goals to stay focused and motivated.
-* Consistency is Key: Stick to your workout plan and meal plan consistently to see results.
+* **Set Goals**: Define clear and achievable fitness goals to stay focused and motivated.
+* **Consistency is Key**: Stick to your workout plan and meal plan consistently to see results.
 
-## Best Practices to Enhance User Experience:
+## Best Practices to Enhance User Experience
 
-* Explore Features: Take the time to explore all the features of Fitness Tracker.
-* Stay Organized: Keep track of your workout plans, meals, and progress regularly to stay on top of your fitness journey.
-* Provide Feedback: Share your feedback and suggestions with the Fitness Tracker team to help improve the app's functionality and user experience.
+* **Explore Features**: Take the time to explore all the features of Fitness Tracker.
+* **Stay Organized**: Keep track of your workout plans, meals, and progress regularly to stay on top of your fitness journey.
+* **Provide Feedback**: Share your feedback and suggestions with the Fitness Tracker team to help improve the app's functionality and user experience.
 
 
