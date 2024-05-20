@@ -56,6 +56,12 @@ Fitness Tracker features offer to help you achieve your fitness goals:
 6. Tap on “Sign up with username” to create an account.
 ###  **How to Subscribe to the Application?** <br>
 ![image](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/6c64ea67-3522-40f7-9a37-e87b7c528b1d) ![image](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/09575760-581b-4efd-9ece-9c42c8c50855)
+1. Signup with your username and password, then you will be presented with the following page to continue your signup.
+2. There is one subscription option: Monthly Subscription for $19.99.
+3. Tap on “Pay with Credit Card”.
+4. Enter your credit card information on the designated fields.
+5. Tap on “Subscribe” to finalize your purchase.
+
 
 
 
