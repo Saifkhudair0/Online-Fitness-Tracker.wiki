@@ -1,6 +1,12 @@
+# Table of Content
+1. [Introduction](#Introduction)
+2. [Overview of the Software](#Overview-of-the-Software)
+3. [Purpose of the User Guide](#Purpose-of-the-User-Guide)
+4. [Target Audience and Prerequisites](#Target-Audience-and-Prerequisites)
+
 Introduction:
 
-Welcome to FitnessPlus Online, your ultimate companion for achieving your fitness goals from the comfort of your own home. This user guide is designed to provide you with a comprehensive overview of the software, its purpose, the target audience, prerequisites, interface elements, features, functionality, and data management.
+Fitness Tracker helps you achieve your fitness goals from the your own home with an easy to use interface and with a set of meals. This user guide is designed to provide you with a overview of the system, its installation manual purpose, the target audience, prerequisites,.
 
 Overview of the Software:
 
