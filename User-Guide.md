@@ -31,6 +31,6 @@ The main interface of Fitness Tracker consists of the following elements:
 
 * **Dashboard**: This is the central hub where you can access all the main features of the application, including Profile page, Progress, Goals and Meals.
 
-*** Menus and Navigation:** Navigate through the application using the menu located at the top of the screen. You can switch between different sections such as Profile page, Progress, Goals and Meals.
+* **Menus and Navigation:** Navigate through the application using the menu located at the top of the screen. You can switch between different sections such as Profile page, Progress, Goals and Meals.
 
 * **Buttons and Icons:** Various buttons and icons are available throughout the application to perform specific actions such as saving Profile changes, Goals, and Meals.
