@@ -53,7 +53,7 @@ Fitness Tracker features offer to help you achieve your fitness goals:
 3. Enter your username on the designated field.
 4. Enter your password on the password field.
 5. Choose between signing up with a username or tapping “continue with Google”. By tapping on “continue with Google”, you agree to the app’s Terms of Service and Privacy Policy.
-6. Tap on “Sign up with username” to create an account.
+6. Tap on “Sign up with username” to create an account.<hr>
 ###  **How to Subscribe to the Application?** <br>
 ![image](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/6c64ea67-3522-40f7-9a37-e87b7c528b1d) ![image](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/09575760-581b-4efd-9ece-9c42c8c50855)
 1. Signup with your username and password, then you will be presented with the following page to continue your signup.
