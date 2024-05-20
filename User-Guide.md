@@ -10,12 +10,12 @@ Fitness Tracker helps you achieve your fitness goals from the your own home with
 
 ##  Overview of the Software:
 
-FitnessPlus Online is a cutting-edge fitness application designed to provide users with personalized workout routines, nutrition plans, progress tracking, and community support. Whether you're a beginner looking to kickstart your fitness journey or an experienced athlete aiming to reach new heights, FitnessPlus has something for everyone.
+Fitness Tracker is a fitness application designed to provide users with personalized workout plans, meal plans and progress tracking. Whether you're a beginner looking to start your fitness journey or an experienced athlete aiming to reach new goals, Fitness Tracker is for everyone.
 
 ##  Purpose of the User Guide:
 
-The purpose of this user guide is to assist you in navigating and utilizing the various features of FitnessPlus Online effectively. By following the instructions provided herein, you'll be able to maximize your experience and achieve optimal results.
+The purpose of this user guide is to assist you in navigating and using the features of Fitness Tracker effectively. By following the instructions provided , you'll be able to enjoy your experience and achieve your goals.
 
 ## Target Audience and Prerequisites:
 
-FitnessPlus Online is suitable for individuals of all fitness levels, from beginners to advanced athletes. No prior fitness experience is required to use the application. However, basic familiarity with using mobile or web applications is recommended.
+Fitness Tracker is suitable for individuals of all fitness levels, from beginners to advanced athletes. No prior fitness experience is required to use the application. However, basic familiarity with using mobile or web applications is recommended.
