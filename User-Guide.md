@@ -46,3 +46,13 @@ Fitness Tracker features offer to help you achieve your fitness goals:
 * **Progress Tracking**: Monitor your progress over time with detailed analytics and visual charts that track your fitness journey.
 
 # Step-by-step guides for using specific functions
+* How to Sign-up for the Application?
+![image](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/b1ef0520-445f-42b3-8c5d-58a33e9d3103)
+1. Launch the app.
+2. Tap on “Create an account”.
+3. Enter your username on the designated field.
+4. Enter your password on the password field.
+5. Choose between signing up with a username or tapping “continue with Google”. By tapping on “continue with Google”, you agree to the app’s Terms of Service and Privacy Policy.
+6. Tap on “Sign up with username” to create an account.
+
+
