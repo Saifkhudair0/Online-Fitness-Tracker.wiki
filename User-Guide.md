@@ -8,14 +8,14 @@
 
 Fitness Tracker helps you achieve your fitness goals from the your own home with an easy to use interface and with a set of meals. This user guide is designed to provide you with a overview of the system, its installation manual purpose, the target audience, prerequisites,.
 
-##  Overview of the Software:
+##  Overview of the Software
 
 Fitness Tracker is a fitness application designed to provide users with personalized workout plans, meal plans and progress tracking. Whether you're a beginner looking to start your fitness journey or an experienced athlete aiming to reach new goals, Fitness Tracker is for everyone.
 
-##  Purpose of the User Guide:
+##  Purpose of the User Guide
 
 The purpose of this user guide is to assist you in navigating and using the features of Fitness Tracker effectively. By following the instructions provided , you'll be able to enjoy your experience and achieve your goals.
 
-## Target Audience and Prerequisites:
+## Target Audience and Prerequisites
 
 Fitness Tracker is suitable for individuals of all fitness levels, from beginners to advanced athletes. No prior fitness experience is required to use the application. However, basic familiarity with using mobile or web applications is recommended.
