@@ -35,12 +35,12 @@ The main interface of Fitness Tracker consists of the following elements:
 
 * **Buttons and Icons:** Various buttons and icons are available throughout the application to perform specific actions such as saving Profile changes, Goals, and Meals as well as editing them.
 
-Features and Functionality:
+# Features and Functionality:
 
-FitnessPlus Online offers a range of features to help you achieve your fitness goals:
+Fitness Tracker features offer to help you achieve your fitness goals:
 
-Workouts: Access a library of pre-designed workout routines or create your own custom workouts tailored to your preferences and fitness level.
+Goals: Create your own workout goals tailored to your preferences and fitness level.
 
-Nutrition Plans: Receive personalized nutrition plans based on your dietary preferences, fitness goals, and lifestyle.
+Meal Plans: Set personalized meal plans based on your dietary preferences, fitness goals.
 
 Progress Tracking: Monitor your progress over time with detailed analytics and visual charts that track your fitness journey.
