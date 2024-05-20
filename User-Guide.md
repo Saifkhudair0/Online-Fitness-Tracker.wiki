@@ -139,3 +139,10 @@ Information on User Roles and Permissions:
 
 Admin: Has full access to all features and settings within the application.
 User: Can access and use the basic features of the application but may have limited access to certain settings.
+
+
+Guidance on Security Features and Settings:
+
+Password Protection: Ensure your account is protected with a strong password and enable two-factor authentication for added security.
+Data Encryption: FitnessPlus Online uses encryption to secure your personal data and protect your privacy.
+Privacy Settings: Review and adjust your privacy settings to control who can view your profile and activities within the application.
