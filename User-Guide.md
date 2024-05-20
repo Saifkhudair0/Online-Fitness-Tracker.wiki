@@ -9,11 +9,11 @@
 * 5.3 [How to Edit your Meals?](#How-to-Edit-your-Meals)
 * 5.4 [How to Add Meals?](#How-to-Add-Meals)
 * 5.5 [How to Add Goals and mark them completed?](#How-to-Add-Goals-and-mark-them-completed)
-
 6. [Data Input and Output](#Data-Input-and-Output)
 7. [Troubleshooting and FAQs](#Troubleshooting-and-FAQs)
 8. [Tips and Best Practices](#Tips-and-Best-Practices)
 9. [User Permissions and Security](#User-Permissions-and-Security)
+10. [Support and Contact Information](#Support-and-Contact-Information)
 
 # Introduction:
 
@@ -150,3 +150,7 @@ Fitness Tracker allows you to input and output data in the following ways:
 
 * **Password Protection**: Ensure your account is protected with a strong password and enable two-factor authentication for added security.
 * **Data Encryption**: Fitness Tracker uses encryption to secure your personal data and protect your privacy.
+
+# Support and Contact Information:
+* Contact-Details: Contactme@support.com.
+* Phone-Number: +962 123456789.
