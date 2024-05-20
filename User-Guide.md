@@ -133,4 +133,9 @@ Fitness Tracker allows you to input and output data in the following ways:
 * **Stay Organized**: Keep track of your workout plans, meals, and progress regularly to stay on top of your fitness journey.
 * **Provide Feedback**: Share your feedback and suggestions with the Fitness Tracker team to help improve the app's functionality and user experience.
 
+User Permissions and Security:
 
+Information on User Roles and Permissions:
+
+Admin: Has full access to all features and settings within the application.
+User: Can access and use the basic features of the application but may have limited access to certain settings.
