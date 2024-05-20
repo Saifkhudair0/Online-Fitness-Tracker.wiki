@@ -3,7 +3,8 @@
 2. [Overview of the Software](#Overview-of-the-Software)
 3. [Purpose of the User Guide](#Purpose-of-the-User-Guide)
 4. [User Interface Overview](#User-Interface-Overview)
-5. [Features and Functionality](#Features-and-Functionality)
+5. > [Features and Functionality](#Features-and-Functionality)
+
 6. [Data Input and Output](#Data-Input-and-Output)
 7. [Troubleshooting and FAQs](#Troubleshooting-and-FAQs)
 8. [Tips and Best Practices](#Tips-and-Best-Practices)
