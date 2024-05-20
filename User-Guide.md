@@ -27,10 +27,10 @@ Fitness Tracker is suitable for individuals of all fitness levels, from beginner
 
 # User Interface Overview:
 
-The main interface of FitnessPlus Online consists of the following elements:
+The main interface of Fitness Tracker consists of the following elements:
 
-Dashboard: This is the central hub where you can access all the main features of the application, including workouts, nutrition plans, progress tracking, and community forums.
+* **Dashboard**: This is the central hub where you can access all the main features of the application, including Profile page, Progress, Goals and Meals.
 
-Menus and Navigation: Navigate through the application using the menu located at the top or side of the screen. You can switch between different sections such as Workouts, Nutrition, Progress, and Community.
+*** Menus and Navigation:** Navigate through the application using the menu located at the top of the screen. You can switch between different sections such as Profile page, Progress, Goals and Meals.
 
-Buttons and Icons: Various buttons and icons are available throughout the application to perform specific actions such as saving workouts, tracking progress, and sharing achievements.
+* **Buttons and Icons:** Various buttons and icons are available throughout the application to perform specific actions such as saving Profile changes, Goals, and Meals.
