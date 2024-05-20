@@ -44,3 +44,5 @@ Fitness Tracker features offer to help you achieve your fitness goals:
 * **Meal Plans**: Set personalized meal plans based on your dietary preferences, fitness goals.
 
 * **Progress Tracking**: Monitor your progress over time with detailed analytics and visual charts that track your fitness journey.
+
+# Step-by-step guides for using specific functions
