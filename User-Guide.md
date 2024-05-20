@@ -4,7 +4,11 @@
 3. [Purpose of the User Guide](#Purpose-of-the-User-Guide)
 4. [User Interface Overview](#User-Interface-Overview)
 5. [Features and Functionality](#Features-and-Functionality)
-> 5.1 [Features and Functionality](#Features-and-Functionality)
+> 5.1 [How to Subscribe to the application?](#How-to-Subscribe-to-the-application?)
+> 5.2 [How to edit your Profile?](#How-to-edit-your-Profile?)
+> 5.3 [How to Edit your Meals?](#How-to-Edit-your-Meals?)
+> 5.4 [How to Add Meals?](#How-to-Add-Meals?)
+> 5.5 [How to Add Goals and mark them completed?](#How-to-Add-Goals-and-mark-them-completed?)
 
 6. [Data Input and Output](#Data-Input-and-Output)
 7. [Troubleshooting and FAQs](#Troubleshooting-and-FAQs)
@@ -48,8 +52,7 @@ Fitness Tracker features offer to help you achieve your fitness goals:
 
 * **Progress Tracking**: Monitor your progress over time with detailed analytics and visual charts that track your fitness journey.
 
-# Step-by-step guides for using specific functions
-###  **How to Sign-up for the Application?** <br>
+#  **How to Sign-up for the Application?** <br>
 ![image](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/b1ef0520-445f-42b3-8c5d-58a33e9d3103)
 1. Launch the app.
 2. Tap on “Create an account”.
@@ -57,21 +60,21 @@ Fitness Tracker features offer to help you achieve your fitness goals:
 4. Enter your password on the password field.
 5. Choose between signing up with a username or tapping “continue with Google”. By tapping on “continue with Google”, you agree to the app’s Terms of Service and Privacy Policy.
 6. Tap on “Sign up with username” to create an account.<hr>
-###  **How to Subscribe to the Application?** <br>
+#  **How to Subscribe to the Application?** <br>
 ![image](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/6c64ea67-3522-40f7-9a37-e87b7c528b1d) ![image](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/09575760-581b-4efd-9ece-9c42c8c50855)
 1. Signup with your username and password, then you will be presented with the following page to continue your signup.
 2. There is one subscription option: Monthly Subscription for $19.99.
 3. Tap on “Pay with Credit Card”.
 4. Enter your credit card information on the designated fields.
 5. Tap on “Subscribe” to finalize your purchase.<hr>
-###  **How to edit your Profile?** <br>
+#  **How to edit your Profile?** <br>
 ![image](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/4ea5ad3d-51bf-4842-999b-83eac214580a) ![image](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/defbf832-d6bf-4a06-b4bb-a3bd5a11e18a)
 1. Tap on your profile picture located at the top right corner of the app.
 2. This will direct you to your profile page.
 3. On your profile page, several options are editable such as your name, username, email, age, weight, bio and phone. Tap on the section you want to edit.
 4. Edit your information on the designated field.
 5. Once done editing, tap on “Save” to save the changes you made on your profile.<hr>
-###  **How to Edit your Meals?** <br>
+#  **How to Edit your Meals?** <br>
 ![image](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/393ff891-443b-4b44-8f80-eb32844a8a77)
 1. Tap on the meal you want to edit.  The details of the meal including time, name, and priority will be displayed.
 2. There will be an "Edit" button located at the right side of each meal. Tap on "Edit".
@@ -80,7 +83,7 @@ Fitness Tracker features offer to help you achieve your fitness goals:
 * Meal Name: Tap on the meal name to edit the name of the meal.
 * Priority: Tap on the priority to change the importance level of the meal (High, Medium, Low).
 4. Once done editing, tap on "Save" located at the bottom middle of the app to save the changes you made on the meal.<hr>
-###  **How to Add Meals?** <br>
+#  **How to Add Meals?** <br>
 ![image](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/1d023457-e797-4f58-91c0-fd96878750d0)
 1. Tap the "+" sign located at the bottom right corner of the app.
 2. You can Add the following details of the meal:
@@ -88,7 +91,7 @@ Fitness Tracker features offer to help you achieve your fitness goals:
 -Meal Name: Tap on the text box to enter a name for the meal.
 -Priority: Tap on the "Low" priority to change the importance level of the meal (High, Medium, Low).
 3. Once done editing, tap on "Save" located at the Bottom middle of the app to save the new meal.<hr>
-###  **How to Add Goals and mark them completed?** <br>
+#  **How to Add Goals and mark them completed?** <br>
 ![image](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/928b2f76-754b-4681-99bb-2ad8b4732d10)
 1. Tap the “+ Add more” button located below “Goal x (Plan x)”.
 2. Enter your goal description on the “Goal” text box.
