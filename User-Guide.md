@@ -39,8 +39,8 @@ The main interface of Fitness Tracker consists of the following elements:
 
 Fitness Tracker features offer to help you achieve your fitness goals:
 
-Goals: Create your own workout goals tailored to your preferences and fitness level.
+* **Goals**: Create your own workout goals tailored to your preferences and fitness level.
 
-Meal Plans: Set personalized meal plans based on your dietary preferences, fitness goals.
+* **Meal Plans**: Set personalized meal plans based on your dietary preferences, fitness goals.
 
-Progress Tracking: Monitor your progress over time with detailed analytics and visual charts that track your fitness journey.
+* **Progress Tracking**: Monitor your progress over time with detailed analytics and visual charts that track your fitness journey.
