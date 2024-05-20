@@ -91,7 +91,7 @@ Fitness Tracker features offer to help you achieve your fitness goals:
 -Meal Name: Tap on the text box to enter a name for the meal.
 -Priority: Tap on the "Low" priority to change the importance level of the meal (High, Medium, Low).
 3. Once done editing, tap on "Save" located at the Bottom middle of the app to save the new meal.<hr>
-# How to Add Goals and mark them completed? <br>
+# How to Add Goals and mark them completed?<br>
 ![image](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/928b2f76-754b-4681-99bb-2ad8b4732d10)
 1. Tap the “+ Add more” button located below “Goal x (Plan x)”.
 2. Enter your goal description on the “Goal” text box.
