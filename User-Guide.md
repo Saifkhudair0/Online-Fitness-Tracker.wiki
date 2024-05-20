@@ -9,3 +9,7 @@ FitnessPlus Online is a cutting-edge fitness application designed to provide use
 Purpose of the User Guide:
 
 The purpose of this user guide is to assist you in navigating and utilizing the various features of FitnessPlus Online effectively. By following the instructions provided herein, you'll be able to maximize your experience and achieve optimal results.
+
+Target Audience and Prerequisites:
+
+FitnessPlus Online is suitable for individuals of all fitness levels, from beginners to advanced athletes. No prior fitness experience is required to use the application. However, basic familiarity with using mobile or web applications is recommended.
