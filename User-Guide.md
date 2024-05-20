@@ -93,6 +93,13 @@ Fitness Tracker features offer to help you achieve your fitness goals:
 4. Once you’ve added a goal, tap the “Save” button located at the Bottom middle of the application.
 5. To set a goal completed, tap the “Done” button located next to the goal <hr>
 
+## Data Input and Output:
+
+FitnessPlus Online allows you to input and output data in the following ways:
+
+Data Input Methods: Input your workout details, nutrition intake, and other relevant data manually through the application's interface.
+
+Exporting or Saving Data: Export your workout logs, nutrition summaries, and progress reports for further analysis or sharing with your fitness coach or healthcare provider.
 
 
 
