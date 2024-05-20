@@ -67,7 +67,17 @@ Fitness Tracker features offer to help you achieve your fitness goals:
 2. This will direct you to your profile page.
 3. On your profile page, several options are editable such as your name, username, email, age, weight, bio and phone. Tap on the section you want to edit.
 4. Edit your information on the designated field.
-5. Once done editing, tap on “Save” to save the changes you made on your profile.
+5. Once done editing, tap on “Save” to save the changes you made on your profile.<hr>
+###  **How to Edit your Meals?** <br>
+![image](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/393ff891-443b-4b44-8f80-eb32844a8a77)
+1. Tap on the meal you want to edit.  The details of the meal including time, name, and priority will be displayed.
+2. There will be an "Edit" button located at the right side of each meal. Tap on "Edit".
+3. You can edit the following details of the meal:
+-Time: Tap on the time to change the scheduled time for the meal.
+-Meal Name: Tap on the meal name to edit the name of the meal.
+-Priority: Tap on the priority to change the importance level of the meal (High, Medium, Low).
+4. Once done editing, tap on "Save" located at the bottom middle of the app to save the changes you made on the meal.<hr>
+
 
 
 
