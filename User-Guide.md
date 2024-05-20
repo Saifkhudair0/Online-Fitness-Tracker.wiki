@@ -73,9 +73,9 @@ Fitness Tracker features offer to help you achieve your fitness goals:
 1. Tap on the meal you want to edit.  The details of the meal including time, name, and priority will be displayed.
 2. There will be an "Edit" button located at the right side of each meal. Tap on "Edit".
 3. You can edit the following details of the meal:
--Time: Tap on the time to change the scheduled time for the meal.
--Meal Name: Tap on the meal name to edit the name of the meal.
--Priority: Tap on the priority to change the importance level of the meal (High, Medium, Low).
+* Time: Tap on the time to change the scheduled time for the meal.
+* Meal Name: Tap on the meal name to edit the name of the meal.
+* Priority: Tap on the priority to change the importance level of the meal (High, Medium, Low).
 4. Once done editing, tap on "Save" located at the bottom middle of the app to save the changes you made on the meal.<hr>
 ###  **How to Add Meals?** <br>
 ![image](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/1d023457-e797-4f58-91c0-fd96878750d0)
@@ -97,9 +97,9 @@ Fitness Tracker features offer to help you achieve your fitness goals:
 
 Fitness Tracker allows you to input and output data in the following ways:
 
-Data Input : Input your workout plan, Meals , and other relevant data manually like profile through the application's interface.
+* **Data Input**: Input your workout plan, Meals , and other relevant data manually like profile through the application's interface.
 
-Saving Data: workout plans, Meals, and progress reports for further analysis.
+* **Saving Data**: workout plans, Meals, and progress reports for further analysis.
 
 
 
