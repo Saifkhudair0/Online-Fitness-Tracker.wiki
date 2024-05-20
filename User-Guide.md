@@ -30,6 +30,7 @@ Fitness Tracker is suitable for individuals of all fitness levels, from beginner
 # User Interface Overview:
 
 The main interface of Fitness Tracker consists of the following elements:
+![image](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/4ea5ad3d-51bf-4842-999b-83eac214580a) ![image](https://github.com/Saifkhudair0/Online-Fitness-Tracker/assets/163840447/defbf832-d6bf-4a06-b4bb-a3bd5a11e18a)<br>
 
 * **Tab**: This is the area where you can access all the main features of the application, including Profile page, Progress, Goals and Meals.
 
