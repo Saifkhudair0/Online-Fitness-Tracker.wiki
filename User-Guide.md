@@ -4,7 +4,7 @@
 3. [Purpose of the User Guide](#Purpose-of-the-User-Guide)
 4. [User Interface Overview](#User-Interface-Overview)
 5. [Features and Functionality](#Features-and-Functionality)
-6. [Target Audience and Prerequisites](#Target-Audience-and-Prerequisites)
+6. [Data Input and Output](#Data-Input-and-Output)
 7. [Target Audience and Prerequisites](#Target-Audience-and-Prerequisites)
 8. [Target Audience and Prerequisites](#Target-Audience-and-Prerequisites)
 
@@ -93,14 +93,13 @@ Fitness Tracker features offer to help you achieve your fitness goals:
 4. Once you’ve added a goal, tap the “Save” button located at the Bottom middle of the application.
 5. To set a goal completed, tap the “Done” button located next to the goal <hr>
 
-## Data Input and Output:
+# Data Input and Output:
 
-FitnessPlus Online allows you to input and output data in the following ways:
+Fitness Tracker allows you to input and output data in the following ways:
 
-Data Input Methods: Input your workout details, nutrition intake, and other relevant data manually through the application's interface.
+Data Input : Input your workout plan, Meals , and other relevant data manually like profile through the application's interface.
 
-Exporting or Saving Data: Export your workout logs, nutrition summaries, and progress reports for further analysis or sharing with your fitness coach or healthcare provider.
-
+Saving Data: workout plans, Meals, and progress reports for further analysis.
 
 
 
