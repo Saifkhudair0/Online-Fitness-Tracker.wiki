@@ -19,3 +19,13 @@ The purpose of this user guide is to assist you in navigating and using the feat
 ## Target Audience and Prerequisites
 
 Fitness Tracker is suitable for individuals of all fitness levels, from beginners to advanced athletes. No prior fitness experience is required to use the application. However, basic familiarity with using mobile or web applications is recommended.
+
+User Interface Overview:
+
+The main interface of FitnessPlus Online consists of the following elements:
+
+Dashboard: This is the central hub where you can access all the main features of the application, including workouts, nutrition plans, progress tracking, and community forums.
+
+Menus and Navigation: Navigate through the application using the menu located at the top or side of the screen. You can switch between different sections such as Workouts, Nutrition, Progress, and Community.
+
+Buttons and Icons: Various buttons and icons are available throughout the application to perform specific actions such as saving workouts, tracking progress, and sharing achievements.
