@@ -7,7 +7,7 @@
 6. [Data Input and Output](#Data-Input-and-Output)
 7. [Troubleshooting and FAQs](#Troubleshooting-and-FAQs)
 8. [Tips and Best Practices](#Tips-and-Best-Practices)
-
+9. [User Permissions and Security](#User-Permissions-and-Security)
 
 # Introduction:
 
@@ -133,16 +133,14 @@ Fitness Tracker allows you to input and output data in the following ways:
 * **Stay Organized**: Keep track of your workout plans, meals, and progress regularly to stay on top of your fitness journey.
 * **Provide Feedback**: Share your feedback and suggestions with the Fitness Tracker team to help improve the app's functionality and user experience.
 
-User Permissions and Security:
+# User Permissions and Security:
 
-Information on User Roles and Permissions:
+## Information on User Roles and Permissions
 
-Admin: Has full access to all features and settings within the application.
-User: Can access and use the basic features of the application but may have limited access to certain settings.
+* **Admin**: Has full access to all features and settings within the application.
+* **User**: Can access and use the basic features of the application but may have limited access to certain settings.
 
+## Guidance on Security Features and Settings
 
-Guidance on Security Features and Settings:
-
-Password Protection: Ensure your account is protected with a strong password and enable two-factor authentication for added security.
-Data Encryption: FitnessPlus Online uses encryption to secure your personal data and protect your privacy.
-Privacy Settings: Review and adjust your privacy settings to control who can view your profile and activities within the application.
+* **Password Protection**: Ensure your account is protected with a strong password and enable two-factor authentication for added security.
+* **Data Encryption**: Fitness Tracker uses encryption to secure your personal data and protect your privacy.
