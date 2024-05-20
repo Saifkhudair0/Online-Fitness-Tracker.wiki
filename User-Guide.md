@@ -5,3 +5,7 @@ Welcome to FitnessPlus Online, your ultimate companion for achieving your fitnes
 Overview of the Software:
 
 FitnessPlus Online is a cutting-edge fitness application designed to provide users with personalized workout routines, nutrition plans, progress tracking, and community support. Whether you're a beginner looking to kickstart your fitness journey or an experienced athlete aiming to reach new heights, FitnessPlus has something for everyone.
+
+Purpose of the User Guide:
+
+The purpose of this user guide is to assist you in navigating and utilizing the various features of FitnessPlus Online effectively. By following the instructions provided herein, you'll be able to maximize your experience and achieve optimal results.
